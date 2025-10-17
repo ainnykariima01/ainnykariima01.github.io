@@ -1,0 +1,265 @@
+<!DOCTYPE html>
+<html lang="id">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>SMK AKL Kreatif - Akuntansi dan Keuangan Lembaga</title>
+    <!-- Memuat Tailwind CSS CDN -->
+    <script src="https://cdn.tailwindcss.com"></script>
+    <!-- Konfigurasi Tailwind untuk warna dan font (Opsional, tapi membantu) -->
+    <script>
+        tailwind.config = {
+            theme: {
+                extend: {
+                    colors: {
+                        'pastel-primary': '#B3C8CF', // Soft Blue
+                        'pastel-secondary': '#FFDADA', // Soft Pink
+                        'pastel-accent': '#EAC7C7',  // Soft Coral
+                        'pastel-bg': '#F7F7F7',      // Off-White/Light Gray
+                        'pastel-text': '#495057',    // Dark Gray for contrast
+                    },
+                    fontFamily: {
+                        sans: ['Inter', 'sans-serif'],
+                    },
+                }
+            }
+        }
+    </script>
+    <!-- Menggunakan font Inter -->
+    <link href="https://fonts.googleapis.com/css2?family=Inter:wght@100..900&display=swap" rel="stylesheet">
+    <style>
+        /* Gaya kustom untuk memastikan Inter digunakan */
+        body {
+            font-family: 'Inter', sans-serif;
+            background-color: var(--pastel-bg);
+            color: var(--pastel-text);
+        }
+    </style>
+</head>
+<body class="bg-pastel-bg antialiased">
+
+    <!-- Header & Navigasi -->
+    <header class="sticky top-0 z-50 bg-white shadow-md">
+        <div class="max-w-7xl mx-auto px-4 sm:px-6 lg:px-8">
+            <div class="flex justify-between items-center py-4 md:justify-start md:space-x-10">
+                <div class="flex justify-start lg:w-0 lg:flex-1">
+                    <a href="#" class="flex items-center space-x-2">
+                        <!-- Ikon Buku Akuntansi (Inline SVG untuk kesan profesional/kreatif) -->
+                        <svg class="h-8 w-8 text-pastel-primary" fill="none" viewBox="0 0 24 24" stroke="currentColor">
+                            <path stroke-linecap="round" stroke-linejoin="round" stroke-width="2" d="M12 6.253v13m0-13C10.832 5.414 9.497 5 8 5c-1.497 0-2.832.414-4 1.253M12 6.253c1.168.839 2.503 1.253 4 1.253 1.497 0 2.832-.414 4-1.253M12 19.253C10.832 18.414 9.497 18 8 18c-1.497 0-2.832.414-4 1.253M12 19.253c1.168-.839 2.503-1.253 4-1.253 1.497 0 2.832.414 4 1.253M12 6.253v13"/>
+                        </svg>
+                        <span class="text-xl font-extrabold text-pastel-text">AKL Kreatif</span>
+                    </a>
+                </div>
+                <nav class="hidden md:flex space-x-10">
+                    <a href="#profil" class="text-base font-medium text-pastel-text hover:text-pastel-primary transition duration-150 ease-in-out">Profil</a>
+                    <a href="#kurikulum" class="text-base font-medium text-pastel-text hover:text-pastel-primary transition duration-150 ease-in-out">Kurikulum</a>
+                    <a href="#prestasi" class="text-base font-medium text-pastel-text hover:text-pastel-primary transition duration-150 ease-in-out">Prestasi</a>
+                    <a href="#kontak" class="text-base font-medium text-pastel-text hover:text-pastel-primary transition duration-150 ease-in-out">Daftar</a>
+                </nav>
+            </div>
+        </div>
+    </header>
+
+    <!-- Bagian Hero/Jumbotron -->
+    <section id="hero" class="bg-pastel-primary/30 py-20 sm:py-32">
+        <div class="max-w-7xl mx-auto px-4 sm:px-6 lg:px-8 text-center">
+            <div class="max-w-3xl mx-auto">
+                <span class="inline-block px-3 py-1 text-sm font-semibold rounded-full bg-pastel-secondary text-pink-800 shadow-lg">#AnakAKLBanget</span>
+                <h1 class="mt-4 text-4xl font-extrabold tracking-tight text-pastel-text sm:text-5xl lg:text-6xl leading-tight">
+                    Masa Depan Keuangan <span class="text-pastel-primary">Dimulai Di Sini!</span>
+                </h1>
+                <p class="mt-6 text-xl text-gray-600">
+                    Siap menjadi ahli di bidang Akuntansi, Perpajakan, dan Keuangan Lembaga? Kami hadir dengan kurikulum super modern dan vibe belajar yang asik!
+                </p>
+                <div class="mt-10 flex justify-center space-x-4">
+                    <a href="#kontak" class="inline-flex items-center justify-center px-6 py-3 border border-transparent text-base font-medium rounded-full shadow-lg text-white bg-pastel-primary hover:bg-pastel-primary/80 transition duration-300 transform hover:scale-105">
+                        Daftar Sekarang
+                    </a>
+                    <a href="#kurikulum" class="inline-flex items-center justify-center px-6 py-3 border border-pastel-primary text-base font-medium rounded-full text-pastel-primary bg-white hover:bg-gray-100 transition duration-300">
+                        Lihat Kurikulum
+                    </a>
+                </div>
+            </div>
+        </div>
+    </section>
+
+    <!-- Bagian Keunggulan / Profil AKL -->
+    <section id="profil" class="py-16 sm:py-24 bg-white">
+        <div class="max-w-7xl mx-auto px-4 sm:px-6 lg:px-8">
+            <div class="lg:text-center">
+                <h2 class="text-base text-pastel-primary font-semibold tracking-wide uppercase">Kenapa AKL Kreatif?</h2>
+                <p class="mt-2 text-3xl leading-8 font-extrabold tracking-tight text-pastel-text sm:text-4xl">
+                    Hitung Cerdas, Karir Hebat
+                </p>
+            </div>
+
+            <div class="mt-10">
+                <dl class="space-y-10 md:space-y-0 md:grid md:grid-cols-3 md:gap-x-8 md:gap-y-10">
+                    <!-- Keunggulan 1: Kurikulum Up-to-Date -->
+                    <div class="relative p-6 bg-pastel-secondary/50 rounded-xl shadow-lg hover:shadow-xl transition duration-300">
+                        <dt>
+                            <div class="absolute flex items-center justify-center h-12 w-12 rounded-full bg-pastel-secondary text-pink-800">
+                                <svg class="h-6 w-6" fill="none" viewBox="0 0 24 24" stroke="currentColor">
+                                    <path stroke-linecap="round" stroke-linejoin="round" stroke-width="2" d="M9 12h6m-6 4h6m2 5H7a2 2 0 01-2-2V5a2 2 0 012-2h5.586a1 1 0 01.707.293l5.414 5.414a1 1 0 01.293.707V19a2 2 0 01-2 2z" />
+                                </svg>
+                            </div>
+                            <p class="ml-16 text-lg leading-6 font-medium text-pastel-text">Kurikulum Digital</p>
+                        </dt>
+                        <dd class="mt-2 ml-16 text-base text-gray-600">
+                            Kami fokus pada Akuntansi Berbasis Komputer (ABK), MYOB, dan software ERP terkini. Siap kerja digital!
+                        </dd>
+                    </div>
+
+                    <!-- Keunggulan 2: Sertifikasi Profesi -->
+                    <div class="relative p-6 bg-pastel-accent/50 rounded-xl shadow-lg hover:shadow-xl transition duration-300">
+                        <dt>
+                            <div class="absolute flex items-center justify-center h-12 w-12 rounded-full bg-pastel-accent text-red-800">
+                                <svg class="h-6 w-6" fill="none" viewBox="0 0 24 24" stroke="currentColor">
+                                    <path stroke-linecap="round" stroke-linejoin="round" stroke-width="2" d="M15 7a2 2 0 012 2v4a2 2 0 01-2 2h-2a2 2 0 01-2-2V9a2 2 0 012-2h2zm0 0V5a2 2 0 012-2h2a2 2 0 012 2v4a2 2 0 01-2 2h-2a2 2 0 01-2-2v-2" />
+                                </svg>
+                            </div>
+                            <p class="ml-16 text-lg leading-6 font-medium text-pastel-text">Lulus Bersertifikat</p>
+                        </dt>
+                        <dd class="mt-2 ml-16 text-base text-gray-600">
+                            Kesempatan mendapatkan sertifikasi profesi kompetensi Akuntansi yang diakui secara nasional.
+                        </dd>
+                    </div>
+
+                    <!-- Keunggulan 3: Magang di Lembaga Ternama -->
+                    <div class="relative p-6 bg-pastel-primary/50 rounded-xl shadow-lg hover:shadow-xl transition duration-300">
+                        <dt>
+                            <div class="absolute flex items-center justify-center h-12 w-12 rounded-full bg-pastel-primary text-indigo-800">
+                                <svg class="h-6 w-6" fill="none" viewBox="0 0 24 24" stroke="currentColor">
+                                    <path stroke-linecap="round" stroke-linejoin="round" stroke-width="2" d="M21 13.255A23.582 23.582 0 0113.882 18h-3.764c-2.404-.785-4.496-2.181-6.118-3.955L3 12l.636-.554c1.622-1.774 3.714-3.17 6.118-3.955h3.764c2.404.785 4.496 2.181 6.118 3.955L21 12l-.636.554zM12 11a1 1 0 00-1 1v2a1 1 0 001 1h2a1 1 0 001-1v-2a1 1 0 00-1-1h-2z" />
+                                </svg>
+                            </div>
+                            <p class="ml-16 text-lg leading-6 font-medium text-pastel-text">Jaringan Industri</p>
+                        </dt>
+                        <dd class="mt-2 ml-16 text-base text-gray-600">
+                            Kerja sama dengan Kantor Akuntan Publik, Bank, dan Perusahaan Multinasional untuk pengalaman magang terbaik.
+                        </dd>
+                    </div>
+                </dl>
+            </div>
+        </div>
+    </section>
+
+    <!-- Bagian Kurikulum (Grid Card) -->
+    <section id="kurikulum" class="py-16 sm:py-24 bg-pastel-secondary/30">
+        <div class="max-w-7xl mx-auto px-4 sm:px-6 lg:px-8">
+            <div class="text-center mb-12">
+                <h2 class="text-base text-pink-700 font-semibold tracking-wide uppercase">Materi Pembelajaran</h2>
+                <p class="mt-2 text-3xl leading-8 font-extrabold tracking-tight text-pastel-text sm:text-4xl">
+                    Roadmap Karir Anak AKL
+                </p>
+            </div>
+            <div class="grid md:grid-cols-2 lg:grid-cols-4 gap-8">
+                
+                <!-- Kurikulum 1 -->
+                <div class="p-6 bg-white rounded-2xl shadow-xl border-t-4 border-pastel-primary transition duration-300 hover:scale-[1.02] transform">
+                    <h3 class="text-xl font-bold text-pastel-primary mb-2">Akuntansi Dasar</h3>
+                    <p class="text-gray-600 text-sm">Jurnal, Buku Besar, Neraca Saldo, Laporan Keuangan. Pondasi wajib seorang Akuntan.</p>
+                </div>
+
+                <!-- Kurikulum 2 -->
+                <div class="p-6 bg-white rounded-2xl shadow-xl border-t-4 border-pastel-secondary transition duration-300 hover:scale-[1.02] transform">
+                    <h3 class="text-xl font-bold text-pink-700 mb-2">Komputer Akuntansi</h3>
+                    <p class="text-gray-600 text-sm">Mahir MYOB Accounting, Zahir, dan penguasaan Excel tingkat lanjut untuk analisis data.</p>
+                </div>
+
+                <!-- Kurikulum 3 -->
+                <div class="p-6 bg-white rounded-2xl shadow-xl border-t-4 border-pastel-accent transition duration-300 hover:scale-[1.02] transform">
+                    <h3 class="text-xl font-bold text-red-700 mb-2">Perpajakan (Brevet A/B)</h3>
+                    <p class="text-gray-600 text-sm">Pajak Penghasilan (PPh), PPN, E-Faktur. Menjadi konsultan pajak muda yang kompeten.</p>
+                </div>
+                
+                <!-- Kurikulum 4 -->
+                <div class="p-6 bg-white rounded-2xl shadow-xl border-t-4 border-pastel-primary transition duration-300 hover:scale-[1.02] transform">
+                    <h3 class="text-xl font-bold text-pastel-primary mb-2">Sistem Keuangan Lembaga</h3>
+                    <p class="text-gray-600 text-sm">Mempelajari alur kas di Bank, Koperasi, dan Lembaga Keuangan Mikro.</p>
+                </div>
+
+            </div>
+        </div>
+    </section>
+
+    <!-- Bagian Testimonial -->
+    <section id="testimonial" class="py-16 sm:py-24">
+        <div class="max-w-4xl mx-auto px-4 sm:px-6 lg:px-8 text-center">
+            <h2 class="text-base text-pastel-accent font-semibold tracking-wide uppercase">Kata Alumni AKL</h2>
+            <p class="mt-2 text-3xl leading-8 font-extrabold tracking-tight text-pastel-text sm:text-4xl mb-12">
+                Mereka Sudah Buktikan!
+            </p>
+            
+            <div class="bg-white p-8 rounded-3xl shadow-2xl border-l-8 border-pastel-primary">
+                <blockquote class="italic text-xl text-gray-700">
+                    "Kurikulum AKL Kreatif benar-benar sesuai dengan tuntutan industri. Magang di KAP (Kantor Akuntan Publik) jadi lebih mudah karena kami sudah mahir software akuntansi sejak di sekolah. Vibe belajarnya juga nggak kaku, jadi gampang nyerap ilmunya!"
+                </blockquote>
+                <div class="mt-6">
+                    <p class="font-bold text-pastel-text">Siti Nur Halimah, S.Ak</p>
+                    <p class="text-sm text-pastel-primary">Lulusan 2023, Bekerja di Bank Swasta Nasional</p>
+                </div>
+            </div>
+
+        </div>
+    </section>
+
+    <!-- Bagian CTA (Call to Action) / Kontak -->
+    <section id="kontak" class="py-20 bg-pastel-primary text-white">
+        <div class="max-w-7xl mx-auto px-4 sm:px-6 lg:px-8">
+            <div class="lg:grid lg:grid-cols-2 lg:gap-8">
+                <div>
+                    <h2 class="text-3xl font-extrabold tracking-tight sm:text-4xl">
+                        Siap Gabung Jadi Anak AKL Keren?
+                    </h2>
+                    <p class="mt-4 text-lg text-white/90">
+                        Pendaftaran tahun ajaran baru dibuka! Jangan tunda kesempatanmu untuk menjadi profesional keuangan muda. Klik tombol di samping atau hubungi kami.
+                    </p>
+                    <div class="mt-6 flex space-x-4">
+                        <a href="mailto:info@aklkreatif.sch.id" class="text-white hover:text-gray-200 flex items-center">
+                            <svg class="h-6 w-6 mr-2" fill="none" viewBox="0 0 24 24" stroke="currentColor"><path stroke-linecap="round" stroke-linejoin="round" stroke-width="2" d="M3 8l7.89 5.26a2 2 0 002.22 0L21 8M5 19h14a2 2 0 002-2V7a2 2 0 00-2-2H5a2 2 0 00-2 2v10a2 2 0 002 2z" /></svg>
+                            info@aklkreatif.sch.id
+                        </a>
+                    </div>
+                </div>
+                
+                <div class="mt-10 lg:mt-0">
+                    <form action="#" method="POST" class="bg-white p-8 rounded-2xl shadow-2xl space-y-4">
+                        <h3 class="text-2xl font-bold text-pastel-primary">Formulir Minat Cepat</h3>
+                        <div>
+                            <label for="nama" class="block text-sm font-medium text-pastel-text">Nama Lengkap</label>
+                            <input type="text" id="nama" name="nama" class="mt-1 block w-full border border-gray-300 rounded-lg shadow-sm p-3 focus:ring-pastel-primary focus:border-pastel-primary text-pastel-text" placeholder="Masukkan nama Anda" required>
+                        </div>
+                        <div>
+                            <label for="asal_sekolah" class="block text-sm font-medium text-pastel-text">Asal Sekolah</label>
+                            <input type="text" id="asal_sekolah" name="asal_sekolah" class="mt-1 block w-full border border-gray-300 rounded-lg shadow-sm p-3 focus:ring-pastel-primary focus:border-pastel-primary text-pastel-text" placeholder="Misal: SMP 1 Jakarta" required>
+                        </div>
+                        <div>
+                            <label for="telepon" class="block text-sm font-medium text-pastel-text">Nomor Telepon/WA</label>
+                            <input type="tel" id="telepon" name="telepon" class="mt-1 block w-full border border-gray-300 rounded-lg shadow-sm p-3 focus:ring-pastel-primary focus:border-pastel-primary text-pastel-text" placeholder="08xxxxxxxxxx" required>
+                        </div>
+                        <button type="submit" class="w-full flex justify-center py-3 px-4 border border-transparent rounded-full shadow-md text-base font-medium text-white bg-pastel-accent hover:bg-pastel-accent/80 transition duration-300 transform hover:scale-[1.02]">
+                            Kirim Minat (Gratis Konsultasi)
+                        </button>
+                    </form>
+                </div>
+            </div>
+        </div>
+    </section>
+
+    <!-- Footer -->
+    <footer class="bg-pastel-text/90">
+        <div class="max-w-7xl mx-auto py-8 px-4 sm:px-6 lg:px-8">
+            <div class="flex flex-wrap justify-between items-center text-sm text-gray-300">
+                <p>&copy; 2024 AKL Kreatif School. All rights reserved.</p>
+                <div class="flex space-x-4 mt-4 sm:mt-0">
+                    <a href="#" class="hover:text-pastel-primary">Privacy Policy</a>
+                    <a href="#" class="hover:text-pastel-primary">Terms of Service</a>
+                </div>
+            </div>
+        </div>
+    </footer>
+
+</body>
+</html>
